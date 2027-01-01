@@ -18,8 +18,8 @@
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",
-    "playwright-core": "^1.65.2",
-    "prettier": "^3.10.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
     "sharp": "^0.35.6"
   }
 }
