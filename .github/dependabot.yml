@@ -43,6 +43,9 @@ updates:
           - "marked"
           - "lodash"
           - "react-responsive-carousel"
+      major-updates:
+        update-types:
+          - "major"
       minor-updates:
         update-types:
           - "minor"
