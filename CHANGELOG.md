@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/fabieu/parquet-viewer/compare/v0.6.1...v0.6.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update Tauri, tokio, the bundled fonts and other dependencies ([c498a90](https://github.com/fabieu/parquet-viewer/commit/c498a90e80ece99ca0a54faa7a01c835d88e6301))
+
 ## [0.6.1](https://github.com/fabieu/parquet-viewer/compare/v0.6.0...v0.6.1) (2026-11-04)
 
 
